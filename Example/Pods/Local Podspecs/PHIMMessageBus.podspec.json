@@ -1,0 +1,27 @@
+{
+  "name": "PHIMMessageBus",
+  "version": "0.1.0",
+  "summary": "A short description of PHIMMessageBus.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/Louis1239/PHIMMessageBus",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Louis1239": "13032678708@163.com"
+  },
+  "source": {
+    "git": "https://github.com/Louis1239/PHIMMessageBus.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "PHIMMessageBus/Classes/**/*",
+  "dependencies": {
+    "ObjectMapper": [
+
+    ]
+  }
+}

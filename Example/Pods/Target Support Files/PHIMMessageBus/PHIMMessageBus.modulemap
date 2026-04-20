@@ -1,0 +1,6 @@
+framework module PHIMMessageBus {
+  umbrella header "PHIMMessageBus-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,14 @@
+use_frameworks!
+
+platform :ios, '10.0'
+
+target 'PHIMMessageBus_Example' do
+  pod 'PHIMMessageBus', :path => '../'
+  pod 'ObjectMapper'
+
+  target 'PHIMMessageBus_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

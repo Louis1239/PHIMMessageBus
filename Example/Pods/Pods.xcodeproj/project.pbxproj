@@ -1,0 +1,1238 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00789924F6FF8825AF75A2776BFA015F /* ISO8601DateTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = B75A94537E71259ABFCB16A3F0B5C776 /* ISO8601DateTransform.swift */; };
+		040C5C8A2F8FA604001744C1 /* PHIMMessageRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 040C5C882F8FA604001744C1 /* PHIMMessageRegistry.swift */; };
+		040C5C8C2F8FA634001744C1 /* PHIMCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 040C5C8B2F8FA634001744C1 /* PHIMCenter.swift */; };
+		045306272F923F9E00A0E5FA /* JSON+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045306252F923F9E00A0E5FA /* JSON+Extension.swift */; };
+		0453062A2F9241AA00A0E5FA /* PHIMMessageLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045306292F9241AA00A0E5FA /* PHIMMessageLog.swift */; };
+		047BAE672F8E5B3900067F12 /* PHIMHandlerProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047BAE662F8E5B3900067F12 /* PHIMHandlerProtocol.swift */; };
+		047BAE712F8E5C3100067F12 /* PHIMMessageContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047BAE702F8E5C3100067F12 /* PHIMMessageContainer.swift */; };
+		047BB2642F8F9FA000067F12 /* PHIMDispatchCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 047BB2632F8F9FA000067F12 /* PHIMDispatchCenter.swift */; };
+		0481F9824059F400F094445B6CE1F07A /* DictionaryTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5997FAFDF12E50A2521F57E252BF8B39 /* DictionaryTransform.swift */; };
+		04C4EAB32F90EEAB00C63E37 /* PHIMMessageKeyProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C4EAB22F90EEAB00C63E37 /* PHIMMessageKeyProvider.swift */; };
+		04C4EAB52F90EEB800C63E37 /* PHIMDefaultKeyProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C4EAB42F90EEB800C63E37 /* PHIMDefaultKeyProvider.swift */; };
+		04C4EAB82F90F46000C63E37 /* PHIMMessageBodyParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C4EAB72F90F46000C63E37 /* PHIMMessageBodyParser.swift */; };
+		04C4EABA2F90F49E00C63E37 /* RootParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C4EAB92F90F49E00C63E37 /* RootParser.swift */; };
+		04C4EABC2F90F4B000C63E37 /* KeyPathParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C4EABB2F90F4B000C63E37 /* KeyPathParser.swift */; };
+		04C4EB062F90FEB500C63E37 /* PHIMMessageModelFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C4EB042F90FEB500C63E37 /* PHIMMessageModelFactory.swift */; };
+		0BD80D0BA5C72ACE2C5D5E18F1E7C517 /* DateFormatterTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E81ECA5516F1FE1E462C54772D935B0 /* DateFormatterTransform.swift */; };
+		2CC335A4FA15A2B3254109561D8D3B52 /* CustomDateFormatTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 407EBD985C74217A1323774EFB635FA7 /* CustomDateFormatTransform.swift */; };
+		3051B194B166E36A3564CA607EBD7589 /* Mapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = C95ADD393055D9159817F2E6EA7BCDAD /* Mapper.swift */; };
+		34E3A0CEF1DF0EF6C3F747CB73B711A2 /* ObjectMapper-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 4841FFC8825E171CD4CC7B621442B45D /* ObjectMapper-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		39E0E6446BA7506FD60899B82736AA3B /* DateTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3179B1F347B0D0E8699D050AEA277ED /* DateTransform.swift */; };
+		3EBEA32B831E9957406B58A7589C4B7D /* ReplaceMe.swift in Sources */ = {isa = PBXBuildFile; fileRef = E14BAE58889EEE7E16EB0C5AB4B84916 /* ReplaceMe.swift */; };
+		424435B35F2591B77429269BDAFEB077 /* HexColorTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0763C5513E0C9C2BFAE001362322DDB6 /* HexColorTransform.swift */; };
+		4FC485A749A8AD5CB5135B86A7422103 /* IntegerOperators.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5955BACE4A13897DB859E371FDA1E47 /* IntegerOperators.swift */; };
+		5177D201A0BAE284B6442C614DDC8524 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		517F7F319A053766D1CE3C3E7A57EB7A /* EnumOperators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F4AC254224F7AD20242E21190402B7A /* EnumOperators.swift */; };
+		5B8EEB396F66172C10168511A111BAEA /* ImmutableMappable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 903641CBB4E2AD613F25E1BADB4686D7 /* ImmutableMappable.swift */; };
+		61D98B283CE925046B10319E0084EB47 /* CodableTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FF1BCD4001CF9C11D8E759330D325C6 /* CodableTransform.swift */; };
+		6EB8DB7E0B46D8D212C632E7F18F45D0 /* EnumTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F760DB2553C865E6AB9B1C9CF1861EA /* EnumTransform.swift */; };
+		7C5679B6B27E7454F3757D1D33080DEB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		8ADB4018037CFE4F125474575661BF55 /* PHIMMessageBus-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 25CB51EE5F965E49225FCB7E92287310 /* PHIMMessageBus-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8B917DFA166E837B520606A888EF9878 /* Pods-PHIMMessageBus_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = A299A2380066D4BC468542C0FFB19CB5 /* Pods-PHIMMessageBus_Example-dummy.m */; };
+		8E2704A6AF675A59F00B43A82F3BCE43 /* ObjectMapper-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 840A1D01972994FA7178CD85F11B1123 /* ObjectMapper-dummy.m */; };
+		90312430AF84DF8634BBA3ECD3384F3F /* ToJSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D2206AE594A369137FA7A03387539D /* ToJSON.swift */; };
+		951EF9AF7676766D0DBF9602F2B197DC /* Operators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F3362C174789C3DFE3298B387DAC43D /* Operators.swift */; };
+		9CBEA18B8CE1446F1FF4BCCE8AE37206 /* Pods-PHIMMessageBus_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = DEBD570EA1C5F200D28D590B26693212 /* Pods-PHIMMessageBus_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A251EE3CE93F32A54196F35C23756357 /* MapError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C23ABDD44ADA27DB9CAE7626CA08163 /* MapError.swift */; };
+		AB88965E4352E39363EF7D9DDFB114B4 /* Pods-PHIMMessageBus_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = DC2B18AA53884364DBDC1B6D9CF79206 /* Pods-PHIMMessageBus_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B29BC196744CCC2D226A5227CE616D5E /* FromJSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = 135E95451969BC10671635417777CD1B /* FromJSON.swift */; };
+		C3DC5EB134B8839153EAD4565ED6338F /* PHIMRawMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28F113ED4D3A835B89E2B13ECEFD1347 /* PHIMRawMessage.swift */; };
+		C5C8B4E9B398A09C20AD3191B687A4A9 /* Mappable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181FDCEAE5E7411B2B4D3A5503B3576A /* Mappable.swift */; };
+		C74A57B9D0D3D8CE03CA6E0779BB0B4D /* DataTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1172ED21E3546166E97B27829A52FE74 /* DataTransform.swift */; };
+		CB69A73073036445EA7F67524ECD6D69 /* URLTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C1CAD43096F34B1AED0734134C07D54 /* URLTransform.swift */; };
+		CC8DBBFECBD1CDC823E6AC6920B472DB /* TransformOf.swift in Sources */ = {isa = PBXBuildFile; fileRef = E23DBE1563A12E8C09AAC3596809056E /* TransformOf.swift */; };
+		CCCB6AC4BD17F2251527413CEB698DE9 /* NSDecimalNumberTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F18500B7F399772509A47D3337E5010 /* NSDecimalNumberTransform.swift */; };
+		D5B5FEC098AD312EE618C3E4010806F0 /* TransformType.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBA3CFC0FE4FD16EEDF49F566ADB492B /* TransformType.swift */; };
+		D98A76939BDF2369CD43DBB47DA23B1E /* TransformOperators.swift in Sources */ = {isa = PBXBuildFile; fileRef = F220E1DFB34D4A12FC56CBC9D136D9D6 /* TransformOperators.swift */; };
+		DC2EA2355A01839055612A711DBB9B2C /* PHIMMessageBus-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 502D58B9389E659A9C022C6BC6C9AA68 /* PHIMMessageBus-dummy.m */; };
+		E008BC717BAB21B6FE8D5A78B256D278 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		E3D98C6BDCC911A9FB0FEA3FAD87807D /* Pods-PHIMMessageBus_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 9B588610E55741110E48889B43D88327 /* Pods-PHIMMessageBus_Tests-dummy.m */; };
+		E8E2ADFAC9C55F678883E055281A5F8C /* PHIMMessageProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36129F6CA7AC827E283386887B6677AD /* PHIMMessageProtocol.swift */; };
+		F7069126FDDC5C0F28DEEED309880622 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		FF9E6D072563A0209EE8D525BE50041E /* Map.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27EF2C83F103567DC13E0436685A065A /* Map.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		63B314DB24780E8722E2BB8B48821926 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1F04929B85D406E671A56C1965F27DC3;
+			remoteInfo = "Pods-PHIMMessageBus_Example";
+		};
+		88D342D26BF9BCB815F1C2FDDB4A1628 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 162E649F50FEC62B61BDD87D1BD422B4;
+			remoteInfo = ObjectMapper;
+		};
+		B8496287EFDB5BE117501561C01E8802 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DE15513EF6AFED7FC214682A0A6927A5;
+			remoteInfo = PHIMMessageBus;
+		};
+		C553206A17F0FF07D6251E3359764F8D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 162E649F50FEC62B61BDD87D1BD422B4;
+			remoteInfo = ObjectMapper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		026FC241A93474964E43BEFDDB4FE068 /* Pods-PHIMMessageBus_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-PHIMMessageBus_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		040C5C882F8FA604001744C1 /* PHIMMessageRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PHIMMessageRegistry.swift; sourceTree = "<group>"; };
+		040C5C8B2F8FA634001744C1 /* PHIMCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PHIMCenter.swift; sourceTree = "<group>"; };
+		045306252F923F9E00A0E5FA /* JSON+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "JSON+Extension.swift"; sourceTree = "<group>"; };
+		045306292F9241AA00A0E5FA /* PHIMMessageLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PHIMMessageLog.swift; sourceTree = "<group>"; };
+		047BAE662F8E5B3900067F12 /* PHIMHandlerProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PHIMHandlerProtocol.swift; sourceTree = "<group>"; };
+		047BAE702F8E5C3100067F12 /* PHIMMessageContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PHIMMessageContainer.swift; sourceTree = "<group>"; };
+		047BB2632F8F9FA000067F12 /* PHIMDispatchCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PHIMDispatchCenter.swift; sourceTree = "<group>"; };
+		04C4EAB22F90EEAB00C63E37 /* PHIMMessageKeyProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PHIMMessageKeyProvider.swift; sourceTree = "<group>"; };
+		04C4EAB42F90EEB800C63E37 /* PHIMDefaultKeyProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PHIMDefaultKeyProvider.swift; sourceTree = "<group>"; };
+		04C4EAB72F90F46000C63E37 /* PHIMMessageBodyParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PHIMMessageBodyParser.swift; sourceTree = "<group>"; };
+		04C4EAB92F90F49E00C63E37 /* RootParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootParser.swift; sourceTree = "<group>"; };
+		04C4EABB2F90F4B000C63E37 /* KeyPathParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyPathParser.swift; sourceTree = "<group>"; };
+		04C4EB042F90FEB500C63E37 /* PHIMMessageModelFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PHIMMessageModelFactory.swift; sourceTree = "<group>"; };
+		0646190EB130867348D89F317F38B961 /* ObjectMapper-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ObjectMapper-Info.plist"; sourceTree = "<group>"; };
+		0763C5513E0C9C2BFAE001362322DDB6 /* HexColorTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HexColorTransform.swift; path = Sources/HexColorTransform.swift; sourceTree = "<group>"; };
+		0CAF03EF924A47169B5D15CC9533CDDD /* Pods-PHIMMessageBus_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-PHIMMessageBus_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		1172ED21E3546166E97B27829A52FE74 /* DataTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DataTransform.swift; path = Sources/DataTransform.swift; sourceTree = "<group>"; };
+		135E95451969BC10671635417777CD1B /* FromJSON.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FromJSON.swift; path = Sources/FromJSON.swift; sourceTree = "<group>"; };
+		181FDCEAE5E7411B2B4D3A5503B3576A /* Mappable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Mappable.swift; path = Sources/Mappable.swift; sourceTree = "<group>"; };
+		1AD48575F42FE9A97CB2E5FEB4777E62 /* PHIMMessageBus.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = PHIMMessageBus.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1F18500B7F399772509A47D3337E5010 /* NSDecimalNumberTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NSDecimalNumberTransform.swift; path = Sources/NSDecimalNumberTransform.swift; sourceTree = "<group>"; };
+		1F4AC254224F7AD20242E21190402B7A /* EnumOperators.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EnumOperators.swift; path = Sources/EnumOperators.swift; sourceTree = "<group>"; };
+		1F760DB2553C865E6AB9B1C9CF1861EA /* EnumTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EnumTransform.swift; path = Sources/EnumTransform.swift; sourceTree = "<group>"; };
+		25CB51EE5F965E49225FCB7E92287310 /* PHIMMessageBus-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "PHIMMessageBus-umbrella.h"; sourceTree = "<group>"; };
+		265EFE01D4C0FE1581DB8E369C4109B6 /* PHIMMessageBus-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "PHIMMessageBus-prefix.pch"; sourceTree = "<group>"; };
+		27EF2C83F103567DC13E0436685A065A /* Map.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Map.swift; path = Sources/Map.swift; sourceTree = "<group>"; };
+		28F113ED4D3A835B89E2B13ECEFD1347 /* PHIMRawMessage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PHIMRawMessage.swift; sourceTree = "<group>"; };
+		2C6186E35977E27356571E54BDB04753 /* PHIMMessageBus.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PHIMMessageBus.debug.xcconfig; sourceTree = "<group>"; };
+		2F3362C174789C3DFE3298B387DAC43D /* Operators.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Operators.swift; path = Sources/Operators.swift; sourceTree = "<group>"; };
+		303E91E5F04CD5CF017311D98B27E99F /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		36129F6CA7AC827E283386887B6677AD /* PHIMMessageProtocol.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PHIMMessageProtocol.swift; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3859F2BEA29BDB8D66BE5EE3A778E24E /* Pods-PHIMMessageBus_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-PHIMMessageBus_Tests-Info.plist"; sourceTree = "<group>"; };
+		390345B0BFC196D6D566E36029FFA1C8 /* PHIMMessageBus.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = PHIMMessageBus.modulemap; sourceTree = "<group>"; };
+		3FFF620136760F98E02A6A7E03F9E27A /* ObjectMapper.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = ObjectMapper.release.xcconfig; sourceTree = "<group>"; };
+		407EBD985C74217A1323774EFB635FA7 /* CustomDateFormatTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CustomDateFormatTransform.swift; path = Sources/CustomDateFormatTransform.swift; sourceTree = "<group>"; };
+		44B12217E7530A988FC1F701E5C7D6C3 /* Pods-PHIMMessageBus_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-PHIMMessageBus_Example-frameworks.sh"; sourceTree = "<group>"; };
+		47D2206AE594A369137FA7A03387539D /* ToJSON.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ToJSON.swift; path = Sources/ToJSON.swift; sourceTree = "<group>"; };
+		4841FFC8825E171CD4CC7B621442B45D /* ObjectMapper-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "ObjectMapper-umbrella.h"; sourceTree = "<group>"; };
+		4E5609693D6617B0C9735DEAC39C3408 /* Pods-PHIMMessageBus_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-PHIMMessageBus_Example-Info.plist"; sourceTree = "<group>"; };
+		502D58B9389E659A9C022C6BC6C9AA68 /* PHIMMessageBus-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "PHIMMessageBus-dummy.m"; sourceTree = "<group>"; };
+		5997FAFDF12E50A2521F57E252BF8B39 /* DictionaryTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DictionaryTransform.swift; path = Sources/DictionaryTransform.swift; sourceTree = "<group>"; };
+		6C23ABDD44ADA27DB9CAE7626CA08163 /* MapError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MapError.swift; path = Sources/MapError.swift; sourceTree = "<group>"; };
+		6E03DB3ED05053FA090D431A82D6C263 /* Pods-PHIMMessageBus_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-PHIMMessageBus_Example.release.xcconfig"; sourceTree = "<group>"; };
+		750F35A6106E719236C8B271613DDC6D /* Pods-PHIMMessageBus_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-PHIMMessageBus_Example.modulemap"; sourceTree = "<group>"; };
+		7C1CAD43096F34B1AED0734134C07D54 /* URLTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = URLTransform.swift; path = Sources/URLTransform.swift; sourceTree = "<group>"; };
+		8336D8EEAA00896A02EB1AB14B2A338A /* Pods_PHIMMessageBus_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PHIMMessageBus_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		840A1D01972994FA7178CD85F11B1123 /* ObjectMapper-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "ObjectMapper-dummy.m"; sourceTree = "<group>"; };
+		88888BDA1E3C3FB50D2BC422C7D7155B /* Pods-PHIMMessageBus_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-PHIMMessageBus_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		8FF1BCD4001CF9C11D8E759330D325C6 /* CodableTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CodableTransform.swift; path = Sources/CodableTransform.swift; sourceTree = "<group>"; };
+		903641CBB4E2AD613F25E1BADB4686D7 /* ImmutableMappable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ImmutableMappable.swift; path = Sources/ImmutableMappable.swift; sourceTree = "<group>"; };
+		95162C5EB153EA528157A9B93F5B3EF7 /* Pods-PHIMMessageBus_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-PHIMMessageBus_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		969740A823C5D4356CCD506E07EEC45F /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		9B588610E55741110E48889B43D88327 /* Pods-PHIMMessageBus_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-PHIMMessageBus_Tests-dummy.m"; sourceTree = "<group>"; };
+		9B6037C56639892F946F38069B41E3EB /* Pods-PHIMMessageBus_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-PHIMMessageBus_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9E81ECA5516F1FE1E462C54772D935B0 /* DateFormatterTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DateFormatterTransform.swift; path = Sources/DateFormatterTransform.swift; sourceTree = "<group>"; };
+		9F2E6797346130829683488E5B531D7F /* ObjectMapper.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = ObjectMapper.debug.xcconfig; sourceTree = "<group>"; };
+		A299A2380066D4BC468542C0FFB19CB5 /* Pods-PHIMMessageBus_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-PHIMMessageBus_Example-dummy.m"; sourceTree = "<group>"; };
+		A91E1A9D80CEFC974E3B6B1F5C650B2C /* Pods_PHIMMessageBus_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PHIMMessageBus_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADBE5CBF01E0B8C80105579221E38062 /* ObjectMapper-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "ObjectMapper-prefix.pch"; sourceTree = "<group>"; };
+		AF8ADDA74497270B227B992D79A5F720 /* PHIMMessageBus.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PHIMMessageBus.release.xcconfig; sourceTree = "<group>"; };
+		B5955BACE4A13897DB859E371FDA1E47 /* IntegerOperators.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = IntegerOperators.swift; path = Sources/IntegerOperators.swift; sourceTree = "<group>"; };
+		B75A94537E71259ABFCB16A3F0B5C776 /* ISO8601DateTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ISO8601DateTransform.swift; path = Sources/ISO8601DateTransform.swift; sourceTree = "<group>"; };
+		B9084FE779702931E8DF1D00A2D725FB /* ObjectMapper.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = ObjectMapper.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC199D9DF530B070FAD2DEB6E84A43DC /* PHIMMessageBus.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = PHIMMessageBus.podspec; sourceTree = "<group>"; tabWidth = 2; };
+		BFE6D370D6BE0C56BB352D3E9950654D /* ObjectMapper.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = ObjectMapper.modulemap; sourceTree = "<group>"; };
+		C95ADD393055D9159817F2E6EA7BCDAD /* Mapper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Mapper.swift; path = Sources/Mapper.swift; sourceTree = "<group>"; };
+		CBA3CFC0FE4FD16EEDF49F566ADB492B /* TransformType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TransformType.swift; path = Sources/TransformType.swift; sourceTree = "<group>"; };
+		D3C77F280626BF9C5BDD73FF75FCD178 /* Pods-PHIMMessageBus_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-PHIMMessageBus_Tests.modulemap"; sourceTree = "<group>"; };
+		DC2B18AA53884364DBDC1B6D9CF79206 /* Pods-PHIMMessageBus_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-PHIMMessageBus_Tests-umbrella.h"; sourceTree = "<group>"; };
+		DEBD570EA1C5F200D28D590B26693212 /* Pods-PHIMMessageBus_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-PHIMMessageBus_Example-umbrella.h"; sourceTree = "<group>"; };
+		E14BAE58889EEE7E16EB0C5AB4B84916 /* ReplaceMe.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReplaceMe.swift; path = PHIMMessageBus/Classes/ReplaceMe.swift; sourceTree = "<group>"; };
+		E23DBE1563A12E8C09AAC3596809056E /* TransformOf.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TransformOf.swift; path = Sources/TransformOf.swift; sourceTree = "<group>"; };
+		E308D716D0991C293660425905238548 /* PHIMMessageBus-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "PHIMMessageBus-Info.plist"; sourceTree = "<group>"; };
+		F220E1DFB34D4A12FC56CBC9D136D9D6 /* TransformOperators.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TransformOperators.swift; path = Sources/TransformOperators.swift; sourceTree = "<group>"; };
+		F3179B1F347B0D0E8699D050AEA277ED /* DateTransform.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DateTransform.swift; path = Sources/DateTransform.swift; sourceTree = "<group>"; };
+		F3839E974D909F2A5D9D759C6608FD9F /* Pods-PHIMMessageBus_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-PHIMMessageBus_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		FF450E9A0FB574BF5B587495A9F19862 /* Pods-PHIMMessageBus_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-PHIMMessageBus_Example.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1B18565C99F773591619C6C3FCD28ECA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C5679B6B27E7454F3757D1D33080DEB /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		451E5763355B23886AFC2262FE92BADE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5177D201A0BAE284B6442C614DDC8524 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		550AB2E101764309225D47F771F1C1BB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E008BC717BAB21B6FE8D5A78B256D278 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A09D3873D56667D61D0A9FFCD8CC35AC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7069126FDDC5C0F28DEEED309880622 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		040C5C872F8FA5F8001744C1 /* Center */ = {
+			isa = PBXGroup;
+			children = (
+				040C5C8B2F8FA634001744C1 /* PHIMCenter.swift */,
+			);
+			path = Center;
+			sourceTree = "<group>";
+		};
+		040C5C892F8FA604001744C1 /* Register */ = {
+			isa = PBXGroup;
+			children = (
+				040C5C882F8FA604001744C1 /* PHIMMessageRegistry.swift */,
+			);
+			path = Register;
+			sourceTree = "<group>";
+		};
+		045306242F923F9E00A0E5FA /* Log */ = {
+			isa = PBXGroup;
+			children = (
+				045306292F9241AA00A0E5FA /* PHIMMessageLog.swift */,
+			);
+			name = Log;
+			path = PHIMMessageBus/Classes/Log;
+			sourceTree = "<group>";
+		};
+		045306262F923F9E00A0E5FA /* Untils */ = {
+			isa = PBXGroup;
+			children = (
+				045306252F923F9E00A0E5FA /* JSON+Extension.swift */,
+			);
+			name = Untils;
+			path = PHIMMessageBus/Classes/Untils;
+			sourceTree = "<group>";
+		};
+		047BAE682F8E5B6400067F12 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				047BAE702F8E5C3100067F12 /* PHIMMessageContainer.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		047BAE722F8E5CA400067F12 /* Dispatch */ = {
+			isa = PBXGroup;
+			children = (
+				047BB2632F8F9FA000067F12 /* PHIMDispatchCenter.swift */,
+			);
+			path = Dispatch;
+			sourceTree = "<group>";
+		};
+		04C4EAB12F90EE8D00C63E37 /* Provider */ = {
+			isa = PBXGroup;
+			children = (
+				04C4EAB22F90EEAB00C63E37 /* PHIMMessageKeyProvider.swift */,
+				04C4EAB42F90EEB800C63E37 /* PHIMDefaultKeyProvider.swift */,
+			);
+			path = Provider;
+			sourceTree = "<group>";
+		};
+		04C4EAB62F90F44D00C63E37 /* Parser */ = {
+			isa = PBXGroup;
+			children = (
+				04C4EAB72F90F46000C63E37 /* PHIMMessageBodyParser.swift */,
+				04C4EAB92F90F49E00C63E37 /* RootParser.swift */,
+				04C4EABB2F90F4B000C63E37 /* KeyPathParser.swift */,
+			);
+			path = Parser;
+			sourceTree = "<group>";
+		};
+		04C4EB052F90FEB500C63E37 /* Factory */ = {
+			isa = PBXGroup;
+			children = (
+				04C4EB042F90FEB500C63E37 /* PHIMMessageModelFactory.swift */,
+			);
+			path = Factory;
+			sourceTree = "<group>";
+		};
+		0B57AE6DD4DBC44BB48020EE58C48581 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				390345B0BFC196D6D566E36029FFA1C8 /* PHIMMessageBus.modulemap */,
+				502D58B9389E659A9C022C6BC6C9AA68 /* PHIMMessageBus-dummy.m */,
+				E308D716D0991C293660425905238548 /* PHIMMessageBus-Info.plist */,
+				265EFE01D4C0FE1581DB8E369C4109B6 /* PHIMMessageBus-prefix.pch */,
+				25CB51EE5F965E49225FCB7E92287310 /* PHIMMessageBus-umbrella.h */,
+				2C6186E35977E27356571E54BDB04753 /* PHIMMessageBus.debug.xcconfig */,
+				AF8ADDA74497270B227B992D79A5F720 /* PHIMMessageBus.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/PHIMMessageBus";
+			sourceTree = "<group>";
+		};
+		10403A08AE247A3F12E7A94C6DE33D74 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				BFE6D370D6BE0C56BB352D3E9950654D /* ObjectMapper.modulemap */,
+				840A1D01972994FA7178CD85F11B1123 /* ObjectMapper-dummy.m */,
+				0646190EB130867348D89F317F38B961 /* ObjectMapper-Info.plist */,
+				ADBE5CBF01E0B8C80105579221E38062 /* ObjectMapper-prefix.pch */,
+				4841FFC8825E171CD4CC7B621442B45D /* ObjectMapper-umbrella.h */,
+				9F2E6797346130829683488E5B531D7F /* ObjectMapper.debug.xcconfig */,
+				3FFF620136760F98E02A6A7E03F9E27A /* ObjectMapper.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/ObjectMapper";
+			sourceTree = "<group>";
+		};
+		33F7EA856154E10E2E15C51BBCBC0EA2 /* Pods-PHIMMessageBus_Example */ = {
+			isa = PBXGroup;
+			children = (
+				750F35A6106E719236C8B271613DDC6D /* Pods-PHIMMessageBus_Example.modulemap */,
+				F3839E974D909F2A5D9D759C6608FD9F /* Pods-PHIMMessageBus_Example-acknowledgements.markdown */,
+				88888BDA1E3C3FB50D2BC422C7D7155B /* Pods-PHIMMessageBus_Example-acknowledgements.plist */,
+				A299A2380066D4BC468542C0FFB19CB5 /* Pods-PHIMMessageBus_Example-dummy.m */,
+				44B12217E7530A988FC1F701E5C7D6C3 /* Pods-PHIMMessageBus_Example-frameworks.sh */,
+				4E5609693D6617B0C9735DEAC39C3408 /* Pods-PHIMMessageBus_Example-Info.plist */,
+				DEBD570EA1C5F200D28D590B26693212 /* Pods-PHIMMessageBus_Example-umbrella.h */,
+				FF450E9A0FB574BF5B587495A9F19862 /* Pods-PHIMMessageBus_Example.debug.xcconfig */,
+				6E03DB3ED05053FA090D431A82D6C263 /* Pods-PHIMMessageBus_Example.release.xcconfig */,
+			);
+			name = "Pods-PHIMMessageBus_Example";
+			path = "Target Support Files/Pods-PHIMMessageBus_Example";
+			sourceTree = "<group>";
+		};
+		59CBE4F3F66828EFE2CA707287819693 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				CB55B4DB8C4C3F7A2D66D9F854664444 /* PHIMMessageBus */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		632245A586B784C7AC533446F9DE7D6D /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				04C4EB052F90FEB500C63E37 /* Factory */,
+				04C4EAB62F90F44D00C63E37 /* Parser */,
+				04C4EAB12F90EE8D00C63E37 /* Provider */,
+				040C5C892F8FA604001744C1 /* Register */,
+				040C5C872F8FA5F8001744C1 /* Center */,
+				047BAE722F8E5CA400067F12 /* Dispatch */,
+				047BAE682F8E5B6400067F12 /* Model */,
+				EE1154265F991808A54F0CCC8B2C9C79 /* Protocol */,
+			);
+			name = Core;
+			path = PHIMMessageBus/Classes/Core;
+			sourceTree = "<group>";
+		};
+		79E82081ED8199262F2F94DC11150A3C /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				33F7EA856154E10E2E15C51BBCBC0EA2 /* Pods-PHIMMessageBus_Example */,
+				B1CAC558BB6B310472C146C4A706A87D /* Pods-PHIMMessageBus_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		7E3B7BA89492725E8E2D3A4756F78798 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B9084FE779702931E8DF1D00A2D725FB /* ObjectMapper.framework */,
+				1AD48575F42FE9A97CB2E5FEB4777E62 /* PHIMMessageBus.framework */,
+				A91E1A9D80CEFC974E3B6B1F5C650B2C /* Pods_PHIMMessageBus_Example.framework */,
+				8336D8EEAA00896A02EB1AB14B2A338A /* Pods_PHIMMessageBus_Tests.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		80A18565E2B5B584D86E793E9567920B /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				B196C892122001869ED7C3323F8A7204 /* ObjectMapper */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		8DCD17E7FBAEB526A407B8EAA684FA33 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				969740A823C5D4356CCD506E07EEC45F /* LICENSE */,
+				BC199D9DF530B070FAD2DEB6E84A43DC /* PHIMMessageBus.podspec */,
+				303E91E5F04CD5CF017311D98B27E99F /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		B196C892122001869ED7C3323F8A7204 /* ObjectMapper */ = {
+			isa = PBXGroup;
+			children = (
+				8FF1BCD4001CF9C11D8E759330D325C6 /* CodableTransform.swift */,
+				407EBD985C74217A1323774EFB635FA7 /* CustomDateFormatTransform.swift */,
+				1172ED21E3546166E97B27829A52FE74 /* DataTransform.swift */,
+				9E81ECA5516F1FE1E462C54772D935B0 /* DateFormatterTransform.swift */,
+				F3179B1F347B0D0E8699D050AEA277ED /* DateTransform.swift */,
+				5997FAFDF12E50A2521F57E252BF8B39 /* DictionaryTransform.swift */,
+				1F4AC254224F7AD20242E21190402B7A /* EnumOperators.swift */,
+				1F760DB2553C865E6AB9B1C9CF1861EA /* EnumTransform.swift */,
+				135E95451969BC10671635417777CD1B /* FromJSON.swift */,
+				0763C5513E0C9C2BFAE001362322DDB6 /* HexColorTransform.swift */,
+				903641CBB4E2AD613F25E1BADB4686D7 /* ImmutableMappable.swift */,
+				B5955BACE4A13897DB859E371FDA1E47 /* IntegerOperators.swift */,
+				B75A94537E71259ABFCB16A3F0B5C776 /* ISO8601DateTransform.swift */,
+				27EF2C83F103567DC13E0436685A065A /* Map.swift */,
+				6C23ABDD44ADA27DB9CAE7626CA08163 /* MapError.swift */,
+				181FDCEAE5E7411B2B4D3A5503B3576A /* Mappable.swift */,
+				C95ADD393055D9159817F2E6EA7BCDAD /* Mapper.swift */,
+				1F18500B7F399772509A47D3337E5010 /* NSDecimalNumberTransform.swift */,
+				2F3362C174789C3DFE3298B387DAC43D /* Operators.swift */,
+				47D2206AE594A369137FA7A03387539D /* ToJSON.swift */,
+				E23DBE1563A12E8C09AAC3596809056E /* TransformOf.swift */,
+				F220E1DFB34D4A12FC56CBC9D136D9D6 /* TransformOperators.swift */,
+				CBA3CFC0FE4FD16EEDF49F566ADB492B /* TransformType.swift */,
+				7C1CAD43096F34B1AED0734134C07D54 /* URLTransform.swift */,
+				10403A08AE247A3F12E7A94C6DE33D74 /* Support Files */,
+			);
+			path = ObjectMapper;
+			sourceTree = "<group>";
+		};
+		B1CAC558BB6B310472C146C4A706A87D /* Pods-PHIMMessageBus_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				D3C77F280626BF9C5BDD73FF75FCD178 /* Pods-PHIMMessageBus_Tests.modulemap */,
+				9B6037C56639892F946F38069B41E3EB /* Pods-PHIMMessageBus_Tests-acknowledgements.markdown */,
+				0CAF03EF924A47169B5D15CC9533CDDD /* Pods-PHIMMessageBus_Tests-acknowledgements.plist */,
+				9B588610E55741110E48889B43D88327 /* Pods-PHIMMessageBus_Tests-dummy.m */,
+				3859F2BEA29BDB8D66BE5EE3A778E24E /* Pods-PHIMMessageBus_Tests-Info.plist */,
+				DC2B18AA53884364DBDC1B6D9CF79206 /* Pods-PHIMMessageBus_Tests-umbrella.h */,
+				95162C5EB153EA528157A9B93F5B3EF7 /* Pods-PHIMMessageBus_Tests.debug.xcconfig */,
+				026FC241A93474964E43BEFDDB4FE068 /* Pods-PHIMMessageBus_Tests.release.xcconfig */,
+			);
+			name = "Pods-PHIMMessageBus_Tests";
+			path = "Target Support Files/Pods-PHIMMessageBus_Tests";
+			sourceTree = "<group>";
+		};
+		CB55B4DB8C4C3F7A2D66D9F854664444 /* PHIMMessageBus */ = {
+			isa = PBXGroup;
+			children = (
+				045306242F923F9E00A0E5FA /* Log */,
+				045306262F923F9E00A0E5FA /* Untils */,
+				E14BAE58889EEE7E16EB0C5AB4B84916 /* ReplaceMe.swift */,
+				632245A586B784C7AC533446F9DE7D6D /* Core */,
+				8DCD17E7FBAEB526A407B8EAA684FA33 /* Pod */,
+				0B57AE6DD4DBC44BB48020EE58C48581 /* Support Files */,
+			);
+			name = PHIMMessageBus;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				59CBE4F3F66828EFE2CA707287819693 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				80A18565E2B5B584D86E793E9567920B /* Pods */,
+				7E3B7BA89492725E8E2D3A4756F78798 /* Products */,
+				79E82081ED8199262F2F94DC11150A3C /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		EE1154265F991808A54F0CCC8B2C9C79 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				36129F6CA7AC827E283386887B6677AD /* PHIMMessageProtocol.swift */,
+				28F113ED4D3A835B89E2B13ECEFD1347 /* PHIMRawMessage.swift */,
+				047BAE662F8E5B3900067F12 /* PHIMHandlerProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		11A022787C9319219F6A64351F3BAA83 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB88965E4352E39363EF7D9DDFB114B4 /* Pods-PHIMMessageBus_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E07AA7E2D4EA250BD172B15A7CB99B5 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8ADB4018037CFE4F125474575661BF55 /* PHIMMessageBus-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E4A66DE2BDA7427A68B2D9C8E5FAD23 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9CBEA18B8CE1446F1FF4BCCE8AE37206 /* Pods-PHIMMessageBus_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5FCC64FF5D39D0EC2156A041B07C3E33 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34E3A0CEF1DF0EF6C3F747CB73B711A2 /* ObjectMapper-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		162E649F50FEC62B61BDD87D1BD422B4 /* ObjectMapper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D33C0E8AF073F3821E2C60FBD5451DB /* Build configuration list for PBXNativeTarget "ObjectMapper" */;
+			buildPhases = (
+				5FCC64FF5D39D0EC2156A041B07C3E33 /* Headers */,
+				A9C198DBC90FE93D1F6609B66EFFBF60 /* Sources */,
+				1B18565C99F773591619C6C3FCD28ECA /* Frameworks */,
+				817B41C0A26278448641364EC3D4E8F8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ObjectMapper;
+			productName = ObjectMapper;
+			productReference = B9084FE779702931E8DF1D00A2D725FB /* ObjectMapper.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		1F04929B85D406E671A56C1965F27DC3 /* Pods-PHIMMessageBus_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1454879FF7787B5AA2108C32D1C01B06 /* Build configuration list for PBXNativeTarget "Pods-PHIMMessageBus_Example" */;
+			buildPhases = (
+				2E4A66DE2BDA7427A68B2D9C8E5FAD23 /* Headers */,
+				98E5B01FDCA17DE24869E177CFA78CA2 /* Sources */,
+				550AB2E101764309225D47F771F1C1BB /* Frameworks */,
+				7C2769BC404E53A332104622E7D97E1C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F1BCA19822A002701F175AC29B2A9B2D /* PBXTargetDependency */,
+				0D8D98BB02F2217C404AE25F1343246D /* PBXTargetDependency */,
+			);
+			name = "Pods-PHIMMessageBus_Example";
+			productName = Pods_PHIMMessageBus_Example;
+			productReference = A91E1A9D80CEFC974E3B6B1F5C650B2C /* Pods_PHIMMessageBus_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		D3DCF8E5AB43F9051383C9400F100EA8 /* Pods-PHIMMessageBus_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F440995643262D08A1E968B17E4A01BA /* Build configuration list for PBXNativeTarget "Pods-PHIMMessageBus_Tests" */;
+			buildPhases = (
+				11A022787C9319219F6A64351F3BAA83 /* Headers */,
+				24EEBC7766AC6DF57CBDD28F15328157 /* Sources */,
+				A09D3873D56667D61D0A9FFCD8CC35AC /* Frameworks */,
+				03C4AEC8B57DA26A75A9DDBE51FF2584 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF35E252D997848AF88CC609AA2B662E /* PBXTargetDependency */,
+			);
+			name = "Pods-PHIMMessageBus_Tests";
+			productName = Pods_PHIMMessageBus_Tests;
+			productReference = 8336D8EEAA00896A02EB1AB14B2A338A /* Pods_PHIMMessageBus_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		DE15513EF6AFED7FC214682A0A6927A5 /* PHIMMessageBus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0E06AA83333DA290024FFBAE76DCF10 /* Build configuration list for PBXNativeTarget "PHIMMessageBus" */;
+			buildPhases = (
+				2E07AA7E2D4EA250BD172B15A7CB99B5 /* Headers */,
+				30B0C3B6DAB0D1BBBCBC696C4083609F /* Sources */,
+				451E5763355B23886AFC2262FE92BADE /* Frameworks */,
+				B45CFEF4D28618B391D1DBF9674DA810 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				89026AEB7C32794463EA374C423EFF99 /* PBXTargetDependency */,
+			);
+			name = PHIMMessageBus;
+			productName = PHIMMessageBus;
+			productReference = 1AD48575F42FE9A97CB2E5FEB4777E62 /* PHIMMessageBus.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 7E3B7BA89492725E8E2D3A4756F78798 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				162E649F50FEC62B61BDD87D1BD422B4 /* ObjectMapper */,
+				DE15513EF6AFED7FC214682A0A6927A5 /* PHIMMessageBus */,
+				1F04929B85D406E671A56C1965F27DC3 /* Pods-PHIMMessageBus_Example */,
+				D3DCF8E5AB43F9051383C9400F100EA8 /* Pods-PHIMMessageBus_Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		03C4AEC8B57DA26A75A9DDBE51FF2584 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7C2769BC404E53A332104622E7D97E1C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		817B41C0A26278448641364EC3D4E8F8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B45CFEF4D28618B391D1DBF9674DA810 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		24EEBC7766AC6DF57CBDD28F15328157 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3D98C6BDCC911A9FB0FEA3FAD87807D /* Pods-PHIMMessageBus_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		30B0C3B6DAB0D1BBBCBC696C4083609F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				040C5C8A2F8FA604001744C1 /* PHIMMessageRegistry.swift in Sources */,
+				DC2EA2355A01839055612A711DBB9B2C /* PHIMMessageBus-dummy.m in Sources */,
+				E8E2ADFAC9C55F678883E055281A5F8C /* PHIMMessageProtocol.swift in Sources */,
+				04C4EABC2F90F4B000C63E37 /* KeyPathParser.swift in Sources */,
+				04C4EB062F90FEB500C63E37 /* PHIMMessageModelFactory.swift in Sources */,
+				045306272F923F9E00A0E5FA /* JSON+Extension.swift in Sources */,
+				04C4EABA2F90F49E00C63E37 /* RootParser.swift in Sources */,
+				047BB2642F8F9FA000067F12 /* PHIMDispatchCenter.swift in Sources */,
+				047BAE672F8E5B3900067F12 /* PHIMHandlerProtocol.swift in Sources */,
+				04C4EAB52F90EEB800C63E37 /* PHIMDefaultKeyProvider.swift in Sources */,
+				04C4EAB32F90EEAB00C63E37 /* PHIMMessageKeyProvider.swift in Sources */,
+				047BAE712F8E5C3100067F12 /* PHIMMessageContainer.swift in Sources */,
+				040C5C8C2F8FA634001744C1 /* PHIMCenter.swift in Sources */,
+				C3DC5EB134B8839153EAD4565ED6338F /* PHIMRawMessage.swift in Sources */,
+				0453062A2F9241AA00A0E5FA /* PHIMMessageLog.swift in Sources */,
+				04C4EAB82F90F46000C63E37 /* PHIMMessageBodyParser.swift in Sources */,
+				3EBEA32B831E9957406B58A7589C4B7D /* ReplaceMe.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98E5B01FDCA17DE24869E177CFA78CA2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8B917DFA166E837B520606A888EF9878 /* Pods-PHIMMessageBus_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9C198DBC90FE93D1F6609B66EFFBF60 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				61D98B283CE925046B10319E0084EB47 /* CodableTransform.swift in Sources */,
+				2CC335A4FA15A2B3254109561D8D3B52 /* CustomDateFormatTransform.swift in Sources */,
+				C74A57B9D0D3D8CE03CA6E0779BB0B4D /* DataTransform.swift in Sources */,
+				0BD80D0BA5C72ACE2C5D5E18F1E7C517 /* DateFormatterTransform.swift in Sources */,
+				39E0E6446BA7506FD60899B82736AA3B /* DateTransform.swift in Sources */,
+				0481F9824059F400F094445B6CE1F07A /* DictionaryTransform.swift in Sources */,
+				517F7F319A053766D1CE3C3E7A57EB7A /* EnumOperators.swift in Sources */,
+				6EB8DB7E0B46D8D212C632E7F18F45D0 /* EnumTransform.swift in Sources */,
+				B29BC196744CCC2D226A5227CE616D5E /* FromJSON.swift in Sources */,
+				424435B35F2591B77429269BDAFEB077 /* HexColorTransform.swift in Sources */,
+				5B8EEB396F66172C10168511A111BAEA /* ImmutableMappable.swift in Sources */,
+				4FC485A749A8AD5CB5135B86A7422103 /* IntegerOperators.swift in Sources */,
+				00789924F6FF8825AF75A2776BFA015F /* ISO8601DateTransform.swift in Sources */,
+				FF9E6D072563A0209EE8D525BE50041E /* Map.swift in Sources */,
+				A251EE3CE93F32A54196F35C23756357 /* MapError.swift in Sources */,
+				C5C8B4E9B398A09C20AD3191B687A4A9 /* Mappable.swift in Sources */,
+				3051B194B166E36A3564CA607EBD7589 /* Mapper.swift in Sources */,
+				CCCB6AC4BD17F2251527413CEB698DE9 /* NSDecimalNumberTransform.swift in Sources */,
+				8E2704A6AF675A59F00B43A82F3BCE43 /* ObjectMapper-dummy.m in Sources */,
+				951EF9AF7676766D0DBF9602F2B197DC /* Operators.swift in Sources */,
+				90312430AF84DF8634BBA3ECD3384F3F /* ToJSON.swift in Sources */,
+				CC8DBBFECBD1CDC823E6AC6920B472DB /* TransformOf.swift in Sources */,
+				D98A76939BDF2369CD43DBB47DA23B1E /* TransformOperators.swift in Sources */,
+				D5B5FEC098AD312EE618C3E4010806F0 /* TransformType.swift in Sources */,
+				CB69A73073036445EA7F67524ECD6D69 /* URLTransform.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0D8D98BB02F2217C404AE25F1343246D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PHIMMessageBus;
+			target = DE15513EF6AFED7FC214682A0A6927A5 /* PHIMMessageBus */;
+			targetProxy = B8496287EFDB5BE117501561C01E8802 /* PBXContainerItemProxy */;
+		};
+		89026AEB7C32794463EA374C423EFF99 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ObjectMapper;
+			target = 162E649F50FEC62B61BDD87D1BD422B4 /* ObjectMapper */;
+			targetProxy = C553206A17F0FF07D6251E3359764F8D /* PBXContainerItemProxy */;
+		};
+		AF35E252D997848AF88CC609AA2B662E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-PHIMMessageBus_Example";
+			target = 1F04929B85D406E671A56C1965F27DC3 /* Pods-PHIMMessageBus_Example */;
+			targetProxy = 63B314DB24780E8722E2BB8B48821926 /* PBXContainerItemProxy */;
+		};
+		F1BCA19822A002701F175AC29B2A9B2D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ObjectMapper;
+			target = 162E649F50FEC62B61BDD87D1BD422B4 /* ObjectMapper */;
+			targetProxy = 88D342D26BF9BCB815F1C2FDDB4A1628 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		111AE58ACDF8896ADFFDB7A7272CA7B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AF8ADDA74497270B227B992D79A5F720 /* PHIMMessageBus.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/PHIMMessageBus/PHIMMessageBus-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/PHIMMessageBus/PHIMMessageBus-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/PHIMMessageBus/PHIMMessageBus.modulemap";
+				PRODUCT_MODULE_NAME = PHIMMessageBus;
+				PRODUCT_NAME = PHIMMessageBus;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		1FA2FA2906EF86A604C0CC387EB442E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 026FC241A93474964E43BEFDDB4FE068 /* Pods-PHIMMessageBus_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-PHIMMessageBus_Tests/Pods-PHIMMessageBus_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-PHIMMessageBus_Tests/Pods-PHIMMessageBus_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		510A118D00A136D8992EE9985E4E0996 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3FFF620136760F98E02A6A7E03F9E27A /* ObjectMapper.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/ObjectMapper/ObjectMapper-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/ObjectMapper/ObjectMapper-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/ObjectMapper/ObjectMapper.modulemap";
+				PRODUCT_MODULE_NAME = ObjectMapper;
+				PRODUCT_NAME = ObjectMapper;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		7EE7A78859F657F6BEFC651185B43192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		9A9D8B1DAE3175317C54759BF014E45C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 95162C5EB153EA528157A9B93F5B3EF7 /* Pods-PHIMMessageBus_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-PHIMMessageBus_Tests/Pods-PHIMMessageBus_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-PHIMMessageBus_Tests/Pods-PHIMMessageBus_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		BACEEBE82272754AFEE2CAE47AFFF1B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9F2E6797346130829683488E5B531D7F /* ObjectMapper.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/ObjectMapper/ObjectMapper-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/ObjectMapper/ObjectMapper-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/ObjectMapper/ObjectMapper.modulemap";
+				PRODUCT_MODULE_NAME = ObjectMapper;
+				PRODUCT_NAME = ObjectMapper;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		D299434AB35E7FD6F7921C8EF24742FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		DB72FE8D0E68CF6703F3409E0CDC5334 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FF450E9A0FB574BF5B587495A9F19862 /* Pods-PHIMMessageBus_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-PHIMMessageBus_Example/Pods-PHIMMessageBus_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-PHIMMessageBus_Example/Pods-PHIMMessageBus_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		E3908E83FCDA69DB451243F0B77A133F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2C6186E35977E27356571E54BDB04753 /* PHIMMessageBus.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/PHIMMessageBus/PHIMMessageBus-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/PHIMMessageBus/PHIMMessageBus-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/PHIMMessageBus/PHIMMessageBus.modulemap";
+				PRODUCT_MODULE_NAME = PHIMMessageBus;
+				PRODUCT_NAME = PHIMMessageBus;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		FFF82C0D098B6BC87C0FBE25D5F2E5B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6E03DB3ED05053FA090D431A82D6C263 /* Pods-PHIMMessageBus_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-PHIMMessageBus_Example/Pods-PHIMMessageBus_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-PHIMMessageBus_Example/Pods-PHIMMessageBus_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1454879FF7787B5AA2108C32D1C01B06 /* Build configuration list for PBXNativeTarget "Pods-PHIMMessageBus_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB72FE8D0E68CF6703F3409E0CDC5334 /* Debug */,
+				FFF82C0D098B6BC87C0FBE25D5F2E5B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1D33C0E8AF073F3821E2C60FBD5451DB /* Build configuration list for PBXNativeTarget "ObjectMapper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BACEEBE82272754AFEE2CAE47AFFF1B0 /* Debug */,
+				510A118D00A136D8992EE9985E4E0996 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
+				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A0E06AA83333DA290024FFBAE76DCF10 /* Build configuration list for PBXNativeTarget "PHIMMessageBus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E3908E83FCDA69DB451243F0B77A133F /* Debug */,
+				111AE58ACDF8896ADFFDB7A7272CA7B9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F440995643262D08A1E968B17E4A01BA /* Build configuration list for PBXNativeTarget "Pods-PHIMMessageBus_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A9D8B1DAE3175317C54759BF014E45C /* Debug */,
+				1FA2FA2906EF86A604C0CC387EB442E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

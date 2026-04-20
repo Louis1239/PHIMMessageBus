@@ -1,0 +1,23 @@
+PODS:
+  - ObjectMapper (4.2.0)
+  - PHIMMessageBus (0.1.0):
+    - ObjectMapper
+
+DEPENDENCIES:
+  - PHIMMessageBus (from `../`)
+
+SPEC REPOS:
+  trunk:
+    - ObjectMapper
+
+EXTERNAL SOURCES:
+  PHIMMessageBus:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  ObjectMapper: 1eb41f610210777375fa806bf161dc39fb832b81
+  PHIMMessageBus: 631228165bbd4ecd23273f2ad5662607d9a5b695
+
+PODFILE CHECKSUM: 5a8e48042baa074f895a2cf2065cd8c0694f8c92
+
+COCOAPODS: 1.16.2
